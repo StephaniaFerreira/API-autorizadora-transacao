@@ -1,0 +1,68 @@
+//ACCOUNT_NOT_ACTIVE
+{
+  "transaction": {
+    "merchant": "alvaro",
+    "amount": 195,
+    "time": "2025-08-26T17:35:23.115Z"
+  },
+  "accountStatus": {
+    "active": "ACCOUNT_NOT_ACTIVE",
+    "availableLimit": 200,
+    "history": []
+  }
+}
+
+
+//FIRST_TRANSACTION_ABOVE_THRESHOLD
+{
+  "transaction": {
+    "merchant": "miguel",
+    "amount": 295,
+    "time": "2025-08-26T17:35:23.115Z"
+  },
+  "accountStatus": {
+    "active": "ACCOUNT_ACTIVE",
+    "availableLimit": 295,
+    "history": []
+  }
+}
+
+//INSUFICIENT_LIMIT
+{
+  "transaction": {
+    "merchant": "julia",
+    "amount": 300,
+    "time": "2025-08-26T19:19:19.098Z"
+  },
+  "accountStatus": {
+    "active": "ACCOUNT_ACTIVE",
+    "availableLimit": 295,
+    "history": [
+      {
+        "merchant": "julia",
+        "amount": 5,
+        "time": "2025-08-25T19:19:19.098Z"
+      }
+    ]
+  }
+}
+
+//DOUBLED_TRANSACTION
+{
+  "transaction": {
+    "merchant": "amelia",
+    "amount": 100,
+    "time": "2025-08-26T19:19:19.098Z"
+  },
+  "accountStatus": {
+    "active": "ACCOUNT_ACTIVE",
+    "availableLimit": 900,
+    "history": [
+      {
+        "merchant": "amelia",
+        "amount": 100,
+        "time": "2025-08-25T19:18:19.098Z"
+      }
+    ]
+  }
+}
