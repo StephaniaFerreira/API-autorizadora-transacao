@@ -19,6 +19,10 @@ Desafio encontrado no [GitHub](https://github.com/fbarreto05/Estagio-Nubank?tab=
 ## Como executar
 
 - Baixar código fonte
+- compile o projeto
+```bash
+     mvn clean install
+```
 - Abrir terminal no Intellij e executar
 ```bash
     mvn spring-boot:run -Dspring-boot.run.jvmArguments="-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=5005
